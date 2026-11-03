@@ -1,0 +1,4 @@
+owner                  = "your.name"
+environment            = "dev"
+subnet_id              = "subnet-0123456789abcdef0"
+vpc_security_group_ids = ["sg-0123456789abcdef0"]
